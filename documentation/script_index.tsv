@@ -1,0 +1,15 @@
+script	purpose
+run_stage2_pipeline.sh	Run the main pbmc-ch Stage 2 workflow.
+02_prepare_pbmc_ch_data.R	Prepare pbmc-ch counts and metadata.
+03_qc_umap_clustering.R	Create the pbmc-ch Seurat QC object.
+04_run_scrublet.py	Run Scrublet on pbmc-ch.
+05_run_scdblfinder.R	Run scDblFinder on pbmc-ch.
+06_run_doubletfinder.R	Run DoubletFinder on pbmc-ch.
+07_benchmark_methods.R	Merge predictions and calculate benchmark metrics.
+08_downstream_before_after.R	Generate before/after doublet-removal summaries.
+09_sanity_check_benchmark.R	Check benchmark consistency and DoubletFinder pK sensitivity.
+run_hm6k_supplementary.sh	Run the hm-6k supplementary workflow.
+10_hm6k_prepare_qc_scdblfinder_doubletfinder.R	Prepare hm-6k, QC, scDblFinder, and DoubletFinder.
+10_hm6k_run_scrublet.py	Run Scrublet on hm-6k.
+10_hm6k_benchmark_compare.R	Calculate hm-6k benchmark metrics and comparison table.
+11_generate_final_figures.R	Generate final main and supplementary figures.
